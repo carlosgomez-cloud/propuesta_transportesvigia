@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transportes Vigía × Jeeves · Tarjetas, viáticos, legalización con IA y pago a proveedores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0B0E;--card:#141418;--card2:#17171C;--green:#00D68F;--gold:#C9A84C;--txt:#F5F5F7;--mut:#9C9CA6;--bd:#26262E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--gold)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3,h4{font-family:'Inter Tight',Inter,sans-serif;letter-spacing:-.02em}
+.gold{color:var(--gold)}.green{color:var(--green)}
+.top{display:flex;justify-content:space-between;align-items:center;padding:26px 0}
+.brand small{display:block;font-size:10px;letter-spacing:.2em;color:var(--mut);font-weight:500}
+.clogo{height:64px;width:auto;border-radius:8px}
+.hero{padding:30px 0 50px;border-bottom:1px solid var(--bd)}
+.pill{display:inline-block;border:1px solid var(--bd);border-radius:999px;padding:6px 14px;font-size:12px;color:var(--mut);margin-bottom:18px}
+.pill.ok{border-color:#1f3a2f;color:var(--green);background:#0f1a15}
+.hero h1{font-size:clamp(30px,4.6vw,50px);line-height:1.08;font-weight:700;max-width:980px}
+.hero p.lead{color:var(--mut);font-size:17px;max-width:840px;margin-top:18px}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.stat{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 16px}
+.stat b{display:block;font-family:'Inter Tight';font-size:22px;color:var(--gold)}
+.stat span{font-size:12px;color:var(--mut)}
+.cards{display:flex;gap:16px;align-items:flex-end;flex-wrap:wrap;margin-top:34px}
+.cc{display:flex;flex-direction:column;gap:8px}
+.cc-photo{background:#000;border:1px solid var(--bd);border-radius:16px;overflow:hidden}
+.cc-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.cc span{font-size:12px;color:var(--mut)}
+.p-elite{width:190px;height:245px}.p-corp{width:260px;height:156px}.p-virt{width:230px;height:139px}.p-pay{width:280px;height:125px}
+nav.jump{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px}
+nav.jump a{font-size:13px;color:var(--mut);text-decoration:none;border:1px solid var(--bd);border-radius:999px;padding:6px 12px}
+nav.jump a:hover{border-color:var(--gold);color:var(--txt)}
+section{padding:56px 0;border-bottom:1px solid var(--bd)}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.sh h2{font-size:clamp(24px,3vw,34px)}
+.sh p{color:var(--mut);max-width:740px;margin-top:6px}
+.tag{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border:1px solid #4a3d18;border-radius:999px;padding:4px 10px;margin-bottom:10px}
+.res-title{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin:6px 0 12px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--bd);border-radius:16px;overflow:hidden}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--bd);vertical-align:top;font-size:14.5px}
+th{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);background:var(--card2)}
+td:first-child{font-weight:600;width:22%}
+td:nth-child(2){color:var(--mut)}
+tr:last-child td{border-bottom:none}
+.tbl{overflow-x:auto}
+.pfm{display:grid;grid-template-columns:1.4fr 1.4fr 1fr 1fr;gap:16px}
+.pm{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:22px}
+.pm.g{border-color:#4a3d18;background:linear-gradient(180deg,#1f1a0d,#141418)}
+.pm .ic{font-size:24px}
+.pm h3{font-size:17px;margin:8px 0 6px}
+.pm p{color:var(--mut);font-size:14px}
+.pm .lbl{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-top:10px}
+.pm.g .lbl{color:var(--gold)}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.wc{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:22px}
+.wc.g{border-color:#4a3d18;background:linear-gradient(180deg,#1f1a0d,#141418)}
+.wc .ic{font-size:24px}
+.wc h3{font-size:17px;margin:8px 0 6px}
+.wc p{color:var(--mut);font-size:14px}
+.wc ul{list-style:none;margin-top:8px}
+.wc li{font-size:13.5px;color:var(--mut);padding:5px 0 5px 20px;position:relative;border-bottom:1px solid #1d1d23}
+.wc li:last-child{border-bottom:none}
+.wc li:before{content:'✓';position:absolute;left:0;color:var(--green);font-weight:700}
+.wc li b{color:var(--txt);font-weight:600}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chip{font-size:12.5px;border:1px solid var(--bd);border-radius:999px;padding:5px 11px;color:var(--txt);background:var(--card2)}
+.chip.on{border-color:#1f3a2f;color:var(--green);background:#0f1a15}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:6px}
+.st{background:var(--card2);border:1px solid var(--bd);border-radius:14px;padding:16px}
+.st b{display:inline-block;width:26px;height:26px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);font:600 13px/24px Inter;text-align:center;margin-bottom:8px}
+.st h4{font-size:15px;margin-bottom:4px}
+.st p{font-size:13.5px;color:var(--mut)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.wa{background:#0e1512;border:1px solid #1f3a2f;border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.wa .hd{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut);border-bottom:1px solid #1f3a2f;padding-bottom:10px}
+.wa .hd i{width:30px;height:30px;border-radius:50%;background:#1f3a2f;display:flex;align-items:center;justify-content:center;font-style:normal;color:var(--green);font-weight:700;font-size:13px}
+.msg{max-width:86%;font-size:13.5px;padding:9px 12px;border-radius:12px;line-height:1.4}
+.msg.in{background:#1b2420;color:var(--txt);border-top-left-radius:4px}
+.msg.out{background:#123d2c;color:var(--txt);align-self:flex-end;border-top-right-radius:4px}
+.msg small{display:block;color:var(--mut);font-size:11px;margin-top:3px}
+.callout{margin-top:16px;font-size:13.5px;background:#1f1a0d;border:1px solid #4a3d18;color:#e9d9a8;border-radius:12px;padding:12px 14px}
+.callout b{color:#f4e6bd}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.kp{background:linear-gradient(180deg,#1f1a0d,#141418);border:1px solid #4a3d18;border-radius:18px;padding:22px}
+.kp .big{font-family:'Inter Tight';font-size:40px;font-weight:800;color:var(--gold);line-height:1}
+.kp h3{font-size:16px;margin:10px 0 4px}
+.kp p{color:var(--mut);font-size:13.5px}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.vc{background:var(--card);border:1px solid var(--bd);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.vf{position:relative;aspect-ratio:16/9;background:#000;cursor:pointer}
+.vf img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85;transition:opacity .2s}
+.vf:hover img{opacity:1}
+.vf .pl{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.vf .pl span{width:64px;height:64px;border-radius:50%;background:rgba(11,11,14,.75);border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:24px;padding-left:4px}
+.vf iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vf.vl{cursor:default}
+.vf video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+@media(min-width:900px){.vids{grid-template-columns:repeat(3,1fr)}}
+.vb{padding:16px 18px}
+.vb .tag{font-size:11px;padding:3px 10px;margin-bottom:8px}
+.vb h3{font-size:16px;margin-bottom:4px}
+.vb p{font-size:13.5px;color:var(--mut)}
+.hub{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:linear-gradient(180deg,#1f1a0d,#141418);border:1px solid #4a3d18;border-radius:18px;padding:22px 24px;margin-bottom:18px}
+.hub h3{font-size:20px}
+.hub p{color:var(--mut);font-size:14px;margin-top:4px;max-width:640px}
+.btn{display:inline-block;background:var(--gold);color:#0B0B0E;border-radius:999px;padding:12px 20px;font:600 14px Inter;text-decoration:none;white-space:nowrap}
+.next{list-style:none;counter-reset:c}
+.next li{counter-increment:c;position:relative;padding:12px 0 12px 42px;border-bottom:1px solid #1d1d23;font-size:14.5px}
+.next li:last-child{border-bottom:none}
+.next li:before{content:counter(c);position:absolute;left:0;top:11px;width:26px;height:26px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);font:600 13px/24px Inter;text-align:center}
+.next li small{display:block;color:var(--mut);font-size:13px}
+.clients{margin-top:28px}
+.clients-img{background:#000;border:1px solid var(--bd);border-radius:16px;padding:18px 22px}
+.clients-img img{width:100%;height:auto;display:block}
+footer{padding:36px 0 50px;color:var(--mut);font-size:13.5px}
+footer b{color:var(--txt)}
+@media(max-width:860px){.pfm{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.p-elite{width:150px;height:195px}.p-corp,.p-virt,.p-pay{width:100%;height:auto;aspect-ratio:1.7}.cc{width:100%}.cc:first-child{width:auto}.clogo{height:48px}.pfm{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top">
+<div class="brand"><img src="https://carlosgomez-cloud.github.io/propuesta_constructorabolivar/jeeves-logo_1.png" alt="Jeeves" style="height:44px;width:auto;display:block"><small style="margin-top:8px">Preparado para</small></div>
+<img class="clogo" src="vigia-logo.png" alt="Transportes Vigía">
+</div>
+
+<div class="hero">
+<span class="pill ok">Resumen para el equipo financiero · Diciembre 2026</span>
+<h1>Tarjetas corporativas con <span class="gold">control total</span>, viáticos según su política, <span class="green">legalización de gastos con IA</span> y pagos a proveedores con dispersión a cuentas.</h1>
+<p class="lead">Lo que conversamos con Transportes Vigía: cómo dar más control a los gastos de viaje y representación de los ejecutivos, quitarle carga manual a la legalización y pagar proveedores desde un mismo cupo, sin afectar la relación con los bancos que financian la flota y en sintonía con la migración a NetSuite.</p>
+<div class="stats">
+<div class="stat"><b>+5.000</b><span>clientes confían en Jeeves</span></div>
+<div class="stat"><b>26 países</b><span>presencia global</span></div>
+<div class="stat"><b>+USD 5.000M</b><span>transaccionados en la plataforma</span></div>
+</div>
+<div class="cards">
+<div class="cc"><div class="cc-photo p-elite"><img src="jeeves-card-world-elite.png" alt="Tarjeta World Elite"></div><span>World Elite · VP y gerencia</span></div>
+<div class="cc"><div class="cc-photo p-corp"><img src="jeeves-card-corporate.png" alt="Tarjeta Corporativa"></div><span>Corporativa física · Viáticos y representación</span></div>
+<div class="cc"><div class="cc-photo p-virt"><img src="jeeves-card-virtual.png" alt="Tarjeta Virtual"></div><span>Virtual · Flypass y pagos en línea</span></div>
+<div class="cc"><div class="cc-photo p-pay"><img src="jeeves-pay-proveedores.png" alt="Jeeves Pay - Dispersión a proveedores"></div><span>Jeeves Pay · Dispersión a proveedores</span></div>
+</div>
+<div class="clients"><div class="clients-img"><img src="jeeves-clientes-v2.png" alt="Clientes de Jeeves: Alpina, Riopaila Castilla, Burger King, Nu, H&amp;M, BMW, Bodytech, Dislicores, Urbaser, Conconcreto y Contex"></div></div>
+<nav class="jump">
+<a href="#diag">Diagnóstico</a><a href="#portafolio">Portafolio</a><a href="#tarjetas">Tarjetas</a><a href="#viaticos">Viáticos</a><a href="#legalizacion">Legalización con IA</a><a href="#jeevespay">Jeeves Pay</a><a href="#grupo">Grupo y NetSuite</a><a href="#eficiencia">Eficiencia financiera</a><a href="#ruta">Hoja de ruta</a><a href="#videos">Videos</a>
+</nav>
+</div>
+
+<section id="diag">
+<div class="sh"><div><h2>Diagnóstico</h2><p>Lo que nos contaron de la operación del Grupo Vigía y cómo lo resuelve Jeeves. El detalle de cada punto está más abajo.</p></div></div>
+<div class="tbl"><table>
+<tr><th>Frente</th><th>Hoy en Vigía</th><th>Con Jeeves</th></tr>
+<tr><td>Gastos de ejecutivos</td><td>Jefes, directores, gerentes y VP usan tarjetas de consumo de PQL Pass.</td><td>Tarjetas corporativas Mastercard (físicas, virtuales y World Elite) con un cupo base por persona que se amplía solo para las fechas de cada viaje.</td></tr>
+<tr><td>Control del gasto</td><td>Cuando se da más libertad, aparecen gastos no autorizados (por ejemplo, almuerzos con invitados).</td><td>Bloqueo de categorías, tarjetas por fechas, por comercio o solo para combustible, y la política de viáticos cargada en la plataforma.</td></tr>
+<tr><td>Viáticos de conductores</td><td>Se consignan a la cuenta del conductor; los montos son cada vez menores porque combustible y peajes van por otras plataformas.</td><td>Sin cambios forzados: la tarjeta queda como opción para operaciones puntuales, con retiro en efectivo disponible y cupo que se libera solo después de legalizar.</td></tr>
+<tr><td>Legalización</td><td>Los conductores envían los recibos por la app propia del grupo y un equipo interno los revisa y contabiliza uno a uno.</td><td>Un agente de IA pide el soporte por WhatsApp, lo asocia a la transacción y entrega solo la lista de inconsistencias.</td></tr>
+<tr><td>Peajes</td><td>Flypass se paga con tarjeta de crédito.</td><td>Tarjeta virtual dedicada a Flypass, con su propio límite y trazabilidad.</td></tr>
+<tr><td>Estructura de grupo</td><td>Transportes Vigía, 4 filiales operativas, una compañía de tecnología y servicios compartidos.</td><td>Cupo por NIT o cupo global del grupo; cada gasto queda en el NIT que corresponde, legal y tributariamente.</td></tr>
+<tr><td>ERP</td><td>Compañías en sistemas distintos (Seven, Alphasys) y migración en curso a NetSuite.</td><td>Integración con NetSuite vía API o archivo con su estructura contable, al ritmo de la migración.</td></tr>
+<tr><td>Relación bancaria</td><td>Reciprocidad clave con los bancos que financian camiones, leasing y renting.</td><td>Jeeves no compite con el financiamiento de flota: se enfoca en el gasto operativo y puede empezar por un frente acotado.</td></tr>
+</table></div>
+</section>
+
+<section id="portafolio">
+<div class="sh"><div><h2>Portafolio Jeeves</h2><p>Una sola plataforma financiera. Para Vigía nos enfocamos en tarjetas con control, legalización de gastos y pago a proveedores.</p></div></div>
+<div class="pfm">
+<div class="pm g"><div class="ic">💳</div><h3>Jeeves Cards</h3><p>Tarjetas Mastercard físicas y virtuales ilimitadas y sin comisiones, con aceptación global y deuda en pesos. Control por tarjeta, categoría, comercio y fechas.</p><div class="lbl">Foco · Ejecutivos y viáticos</div></div>
+<div class="pm g"><div class="ic">🏦</div><h3>Jeeves Pay</h3><p>Transferencias a cuentas de proveedores y terceros en Colombia desde el mismo cupo de crédito, con pagos masivos y flujos de aprobación.</p><div class="lbl">Foco · Proveedores</div></div>
+<div class="pm"><div class="ic">📊</div><h3>Plataforma de control</h3><p>Reportería, gestión de equipos y permisos, módulo contable y reembolsos con trazabilidad completa.</p><div class="lbl">Incluido</div></div>
+<div class="pm"><div class="ic">🤖</div><h3>Agentes de IA</h3><p>Legalización por WhatsApp, lectura de facturas y auditoría automática de soportes.</p><div class="lbl">Incluido</div></div>
+</div>
+</section>
+
+<section id="tarjetas">
+<div class="sh"><div><span class="tag">Jeeves Cards</span><h2>Tarjetas con exactamente el control que Vigía necesita</h2><p>Cada tarjeta se configura con quién la usa, cuánto, cuándo y dónde. Todo se administra desde la plataforma, sin depender del banco.</p></div></div>
+<div class="feat">
+<div class="wc g"><div class="ic">✈️</div><h3>Cupo base que se amplía para viajar</h3><p>El caso que planteó Sebastián: cada ejecutivo con una tarjeta de, por ejemplo, $1.000.000 para representación, y un cupo adicional que se activa solo para las fechas de un viaje.</p></div>
+<div class="wc"><div class="ic">📊</div><h3>Cuatro tipos de límite</h3><p>Defina con qué frecuencia se renueva el cupo de cada tarjeta:</p><div class="chips"><span class="chip">Diario</span><span class="chip">Semanal</span><span class="chip">Mensual</span><span class="chip on">De por vida</span></div><p style="margin-top:8px;font-size:12.5px">"De por vida": el cupo no se renueva solo; usted lo recarga cuando se legalice el gasto.</p></div>
+<div class="wc"><div class="ic">📅</div><h3>Vigencia por fechas</h3><p>La tarjeta solo funciona entre las fechas que usted defina, por ejemplo del 10 al 17 de un viaje. Las fechas se pueden mover cuando lo necesite.</p></div>
+<div class="wc"><div class="ic">🎯</div><h3>Control por categoría y comercio</h3><ul><li><b>Bloquear</b> categorías (licores, entretenimiento…)</li><li><b>Habilitar solo</b> una categoría, por ejemplo combustible</li><li><b>Limitar a un comercio</b> específico, como Flypass</li></ul></div>
+<div class="wc"><div class="ic">⚡</div><h3>Creación masiva</h3><p>Cree 100 tarjetas o más en un solo lote, físicas o virtuales, para equipos completos o para cada filial.</p></div>
+<div class="wc"><div class="ic">🖤</div><h3>World Elite para la alta dirección</h3><p>La categoría más alta de Mastercard, con un paquete amplio de seguros y beneficios para VP y viajeros frecuentes.</p></div>
+<div class="wc"><div class="ic">⏱️</div><h3>Visibilidad en tiempo real</h3><p>Cada transacción aparece al instante con monto, usuario, compañía, comercio, categoría y soporte. Sin esperar extractos.</p></div>
+<div class="wc"><div class="ic">🌎</div><h3>Aceptación global</h3><p>Mastercard funciona en cualquier país y moneda; Jeeves convierte toda la deuda a pesos colombianos.</p></div>
+</div>
+</section>
+
+<section id="viaticos">
+<div class="sh"><div><span class="tag">Viáticos</span><h2>La política de viajes de Vigía, dentro de la plataforma</h2><p>Se carga una sola vez y el sistema calcula el presupuesto de cada viaje (alimentación y transporte, ya que tiquete y hotel los cubre la compañía). Sin anticipos y sin calcular a mano.</p></div></div>
+<div class="steps">
+<div class="st"><b>1</b><h4>Solicitud del viaje</h4><p>El colaborador indica destino y fechas, por ejemplo Bogotá – Santa Marta del 10 al 15.</p></div>
+<div class="st"><b>2</b><h4>Presupuesto automático</h4><p>Jeeves calcula el valor que corresponde según la política de viáticos de Vigía.</p></div>
+<div class="st"><b>3</b><h4>Aprobación</h4><p>La solicitud llega a quien defina la compañía: jefe directo, gerencia o finanzas.</p></div>
+<div class="st"><b>4</b><h4>Tarjeta con el monto exacto</h4><p>Se carga el presupuesto aprobado y la tarjeta queda activa solo en las fechas del viaje.</p></div>
+<div class="st"><b>5</b><h4>Próximos viajes</h4><p>La misma tarjeta recibe el presupuesto de cada nueva solicitud. Nadie queda con un plástico activo sin necesidad.</p></div>
+</div>
+<div class="callout"><b>Sobre los conductores:</b> entendemos que muchos prefieren recibir el dinero en su cuenta, y es algo común en el sector. No proponemos cambiar esa práctica. Si en el futuro alguna operación quiere probarlo, las tarjetas permiten retiro en efectivo, cupos "de por vida" que se liberan solo después de legalizar y legalización por WhatsApp sin descargar ninguna app.</div>
+</section>
+
+<section id="legalizacion">
+<div class="sh"><div><span class="tag">Agentes de IA</span><h2>Legalización de gastos por WhatsApp</h2><p>El usuario no tiene que entrar a ninguna app ni buscar la transacción. El agente se encarga, y el equipo que hoy revisa recibo por recibo se concentra solo en las excepciones.</p></div></div>
+<div class="two">
+<div class="wa">
+<div class="hd"><i>J</i> Asistente Jeeves · WhatsApp</div>
+<div class="msg in">Acaba de entrar tu compra en <b>Restaurante El Muelle</b> por $86.000. Envía el recibo por aquí y lo asocio automáticamente.<small>13:12</small></div>
+<div class="msg out">📎 factura_elmuelle.jpg<small>13:14</small></div>
+<div class="msg in">Gracias, lo recibimos. Estamos buscando la transacción correspondiente…<small>13:14</small></div>
+<div class="msg in">✅ Tu recibo quedó vinculado. ¿Cuál fue el propósito de esta compra?<small>13:15</small></div>
+<div class="msg out">Alimentación · visita a cliente en Santa Marta<small>13:15</small></div>
+</div>
+<div class="wc" style="display:flex;flex-direction:column;gap:6px">
+<h3 style="margin-top:0">Lo que hace el agente</h3>
+<ul>
+<li><b>Escribe apenas ocurre la compra</b> y asocia el soporte a la transacción</li>
+<li><b>Varios recibos a la vez</b>: uno a uno o todos juntos al final del día</li>
+<li><b>Lee la factura (OCR)</b> y deja los datos listos para contabilizar</li>
+<li><b>Pregunta el propósito</b> para asignar cuenta y centro de costo</li>
+<li><b>Verifica</b> que el soporte corresponda al gasto</li>
+<li><b>Recuerda</b> los soportes pendientes</li>
+</ul>
+</div>
+</div>
+<div class="res-title" style="margin-top:28px">Revisión por excepción</div>
+<div class="three">
+<div class="wc g"><div class="ic">🔍</div><h3>Agente auditor</h3><p>Revisa todas las transacciones y entrega solo lo que requiere atención, por ejemplo: "de 1.000 transacciones, 20 no tienen soporte y 5 no corresponden".</p></div>
+<div class="wc"><div class="ic">📏</div><h3>Reglas de soporte</h3><p>Defina qué gastos exigen soporte y bloquee la tarjeta cuando alguien acumule soportes pendientes.</p></div>
+<div class="wc"><div class="ic">📤</div><h3>Datos listos para el ERP</h3><p>Descargue un archivo para el proceso contable o envíe la información a su ERP con la frecuencia y los campos que defina.</p></div>
+</div>
+</section>
+
+<section id="jeevespay">
+<div class="sh"><div><span class="tag">Jeeves Pay</span><h2>Pago a proveedores desde el mismo cupo</h2><p>El cupo que asigna Jeeves no es solo para tarjetas: también sirve para transferir a cuentas de cualquier proveedor o tercero en Colombia, como capital de trabajo flotante.</p></div></div>
+<div class="feat">
+<div class="wc g"><div class="ic">⚡</div><h3>Pagos en minutos</h3><p>Las transferencias van sobre los rieles de Bre-B, sin depender de los cortes de ACH.</p></div>
+<div class="wc"><div class="ic">📦</div><h3>Hasta 1.500 pagos por lote</h3><p>Cargue los pagos programados desde su ERP o seleccione proveedores ya guardados; pague de inmediato o en una fecha definida.</p></div>
+<div class="wc"><div class="ic">👥</div><h3>Doble control</h3><p>Una persona prepara los pagos y los aprobadores, definidos por monto o tipo de pago, dan el visto bueno antes de que se ejecuten.</p></div>
+<div class="wc"><div class="ic">🔄</div><h3>Cupo revolvente</h3><p>Si paga antes del corte, el cupo se libera al 100% de inmediato. No tiene que esperar al siguiente ciclo.</p></div>
+</div>
+<div class="steps" style="margin-top:16px">
+<div class="st"><b>1</b><h4>Proveedores, una sola vez</h4><p>Se cargan desde el ERP con sus cuentas bancarias y quedan guardados.</p></div>
+<div class="st"><b>2</b><h4>Armar el pago</h4><p>Individual o masivo, inmediato o programado.</p></div>
+<div class="st"><b>3</b><h4>Aprobación</h4><p>Las tareas llegan a quienes deben autorizar.</p></div>
+<div class="st"><b>4</b><h4>Dispersión</h4><p>El dinero llega a la cuenta del proveedor en minutos.</p></div>
+</div>
+</section>
+
+<section id="grupo">
+<div class="sh"><div><span class="tag">Grupo y contabilidad</span><h2>Diseñado para un grupo empresarial y para NetSuite</h2><p>La estructura se adapta a Vigía, no al revés.</p></div></div>
+<div class="two">
+<div class="wc g"><div class="ic">🏢</div><h3>Cupo por NIT o cupo global de grupo</h3><ul><li><b>Por compañía:</b> se analiza cada NIT y cada una tiene su cupo</li><li><b>Global:</b> se analiza el grupo y finanzas distribuye el cupo entre filiales</li><li>Cada gasto <b>afecta al NIT que corresponde</b>, legal y tributariamente</li><li>Saldo, consumo y disponible <b>por compañía en tiempo real</b></li></ul></div>
+<div class="wc"><div class="ic">🔌</div><h3>Integración con NetSuite</h3><ul><li><b>Importación única</b> de cuentas, centros de costo y proveedores</li><li><b>Cada transacción llega clasificada</b> con su cuenta y centro de costo</li><li><b>Vía API</b> con la frecuencia y los campos que definan, o <b>vía archivo</b> con la estructura del ERP</li><li>La implementación se <b>alinea con el cronograma de migración</b> para no recargar al equipo financiero</li></ul></div>
+</div>
+</section>
+
+<section id="eficiencia">
+<div class="sh"><div><span class="tag">Eficiencia financiera</span><h2>Beneficios financieros para el grupo</h2><p>Además del control y la automatización, cada peso que pasa por Jeeves trae beneficios directos.</p></div></div>
+<div class="kpis">
+<div class="kp"><div class="big">37 días</div><h3>Sin intereses</h3><p>De apalancamiento en tarjetas y en Jeeves Pay, bajo el mismo ciclo de una tarjeta de crédito.</p></div>
+<div class="kp"><div class="big">0%</div><h3>4x1000</h3><p>Exención total del gravamen a los movimientos financieros en las operaciones a través de Jeeves.</p></div>
+<div class="kp"><div class="big">1%</div><h3>Cashback</h3><p>Durante los primeros 6 meses de uso de la tarjeta corporativa.</p></div>
+<div class="kp"><div class="big">$0</div><h3>Comisiones por tarjeta</h3><p>Tarjetas ilimitadas, físicas y virtuales, sin costo de emisión.</p></div>
+</div>
+<div class="callout"><b>Complemento, no reemplazo, de la relación bancaria:</b> Jeeves no compite con los bancos en el financiamiento de flota, leasing ni renting. Se concentra en el gasto operativo (viáticos, representación y proveedores) y puede empezar por un frente acotado, como las tarjetas de ejecutivos, sin mover la transaccionalidad principal del grupo.</div>
+</section>
+
+<section id="ruta">
+<div class="sh"><div><h2>Hoja de ruta propuesta</h2><p>Una implementación por fases, al ritmo del equipo financiero y de la migración a NetSuite.</p></div></div>
+<div class="steps">
+<div class="st"><b>1</b><h4>Ejecutivos y directivos</h4><p>Tarjetas con cupos controlados, viáticos con la política cargada y legalización por WhatsApp.</p></div>
+<div class="st"><b>2</b><h4>Proveedores y pagos recurrentes</h4><p>Jeeves Pay para los proveedores que finanzas priorice, y una tarjeta dedicada a Flypass y otras plataformas.</p></div>
+<div class="st"><b>3</b><h4>Conductores · opcional</h4><p>Solo para operaciones puntuales, si lo deciden, sin cambiar la práctica actual.</p></div>
+</div>
+<div class="res-title" style="margin-top:32px">Próximos pasos</div>
+<div class="wc">
+<ol class="next">
+<li>Sesión con el equipo financiero<small>Ver la plataforma en vivo, resolver dudas y definir el alcance de una implementación inicial.</small></li>
+<li>Información para dimensionar<small>Gasto mensual de viajes y representación, número de tarjetas, volumen de pagos a proveedores, compañías a incluir y política de viajes.</small></li>
+<li>Estudio de crédito<small>RUT, Cámara de Comercio, estados financieros, extractos de 3 meses, declaración de renta, composición accionaria y cédula del representante legal, por cada compañía (y estados consolidados si se evalúa un cupo de grupo).</small></li>
+<li>Configuración y lanzamiento<small>Carga de la política, estructura contable y usuarios, alineada con NetSuite.</small></li>
+</ol>
+</div>
+</section>
+
+<section id="videos">
+<div class="sh"><div><h2>Véalo en acción</h2><p>Videos cortos sobre lo que conversamos: la plataforma, la contabilidad, los soportes, los viáticos y el pago a proveedores.</p></div></div>
+<div class="hub">
+<div><h3>🎬 Conoce la plataforma · Demo</h3><p><b style="color:var(--txt)">Conoce a Jeeves, paso a paso:</b> tutoriales para crear tarjetas, invitar al equipo, usar el asistente de IA y las herramientas de contabilidad (Colombia · español).</p></div>
+<a class="btn" href="https://welcome-jeeves.jeeves-8317.chatgpt.site/" target="_blank" rel="noopener">Conoce a Jeeves ↗</a>
+</div>
+<div class="vids">
+<div class="vc"><div class="vf" data-v="ol8S1W9aeas"><img src="https://i.ytimg.com/vi/ol8S1W9aeas/hqdefault.jpg" alt=""><div class="pl"><span>▶</span></div></div><div class="vb"><span class="tag">Demo · Plataforma</span><h3>Guía de la plataforma Jeeves en Colombia</h3><p>Recorrido por tarjetas, transacciones con soportes faltantes, equipos, integración contable y políticas de aprobación.</p></div></div>
+<div class="vc"><div class="vf" data-v="R1sPPtjGIBQ"><img src="https://i.ytimg.com/vi/R1sPPtjGIBQ/hqdefault.jpg" alt=""><div class="pl"><span>▶</span></div></div><div class="vb"><span class="tag">Viáticos</span><h3>Viáticos legalizados en el momento de la compra</h3><p>Caso Burger King: cada viajero paga con su tarjeta, sube la foto de la factura y la legalización queda hecha.</p></div></div>
+<div class="vc"><div class="vf" data-v="Fgnr3yAzhYc"><img src="https://i.ytimg.com/vi/Fgnr3yAzhYc/hqdefault.jpg" alt=""><div class="pl"><span>▶</span></div></div><div class="vb"><span class="tag">Soportes y facturas</span><h3>Facturas de todos los gastos en un solo lugar</h3><p>Caso H&amp;M: soportes centralizados para la conciliación.</p></div></div>
+<div class="vc"><div class="vf vl"><video controls preload="none" playsinline poster="jeeves-video-04.jpg"><source src="jeeves-video-04.mp4" type="video/mp4"></video></div><div class="vb"><span class="tag">Contabilidad</span><h3>Contabilidad en automático</h3><p>Categorías, reglas contables y exportación al ERP: cada gasto queda clasificado y listo para registrar.</p></div></div>
+<div class="vc"><div class="vf" data-v="UMaLnLz2isE"><img src="https://i.ytimg.com/vi/UMaLnLz2isE/hqdefault.jpg" alt=""><div class="pl"><span>▶</span></div></div><div class="vb"><span class="tag">Jeeves Pay · Proveedores</span><h3>Pago a proveedores en tiempo real en Colombia</h3><p>Jeeves Pay: dispersión a cuentas desde el mismo cupo.</p></div></div>
+<div class="vc"><div class="vf" data-v="aDBybQsWovc"><img src="https://i.ytimg.com/vi/aDBybQsWovc/hqdefault.jpg" alt=""><div class="pl"><span>▶</span></div></div><div class="vb"><span class="tag">Credenciales</span><h3>Por qué los CFO eligen Jeeves</h3><p>Lo que dicen los equipos financieros que ya trabajan con Jeeves.</p></div></div>
+</div>
+</section>
+
+<footer>
+<b>Carlos Gómez</b> · Senior Enterprise AE · Jeeves Colombia · carlos.gomez@tryjeeves.com · +57 316 480 1023<br>
+<span style="font-size:12px">Documento informativo de producto, preparado para Transportes Vigía. Las condiciones finales están sujetas al estudio de crédito.</span>
+</footer>
+</div>
+
+<script>
+document.querySelectorAll('.vf:not(.vl)').forEach(function(el){el.addEventListener('click',function(){if(el.querySelector('iframe'))return;var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+el.dataset.v+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;el.innerHTML='';el.appendChild(f);});});
+</script>
+</body>
+</html>
